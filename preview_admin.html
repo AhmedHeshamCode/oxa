@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OXACODE | ADMIN ACCESS (PREVIEW)</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <!-- SIMULATED DASHBOARD SCREEN -->
+        <header>
+            <div class="brand">ADMIN</div>
+            <nav>
+                <a href="preview_index.html">VIEW SITE</a>
+                <a href="#" style="color: #ff5555;">LOGOUT</a>
+            </nav>
+        </header>
+
+        <div class="hero">
+            <h1>UPLOAD PROTOCOL</h1>
+            <p>SECURE FILE TRANSMISSION ACTIVE</p>
+        </div>
+
+        <div class="upload-zone" id="drop-zone">
+            <i class="fas fa-cloud-upload-alt" style="font-size: 4rem; color: var(--primary-color); margin-bottom: 1rem;"></i>
+            <h3>DRAG FILE or CLICK TO BROWSE</h3>
+            <p>Supported Format: .txt</p>
+            <input type="file" id="file-input" style="display: none;">
+        </div>
+
+        <script>
+            // Visual Interaction Logic for Preview
+            const dropZone = document.getElementById('drop-zone');
+            
+            dropZone.addEventListener('dragover', (e) => {
+                e.preventDefault();
+                dropZone.classList.add('dragover');
+            });
+
+            dropZone.addEventListener('dragleave', () => {
+                dropZone.classList.remove('dragover');
+            });
+
+            dropZone.addEventListener('drop', (e) => {
+                e.preventDefault();
+                dropZone.classList.remove('dragover');
+                alert('PREVIEW MODE: File upload simulation complete.');
+            });
+
+            dropZone.addEventListener('click', () => {
+                alert('PREVIEW MODE: File browser simulation.');
+            });
+        </script>
+    </div>
+</body>
+</html>

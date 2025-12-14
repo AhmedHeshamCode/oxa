@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OXACODE | DATABASE (PREVIEW)</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="brand">OXACODE</div>
+            <nav>
+                <a href="#" class="active">DATABASE</a>
+                <a href="preview_admin.html">ACCESS TERMINAL</a>
+            </nav>
+        </header>
+
+        <section class="hero">
+            <h1>PRIVATE DATABASE</h1>
+            <p>SECURE TEXT ARCHIVE // ACCESS GRANTED</p>
+        </section>
+
+        <section class="file-grid">
+            <!-- DEMO FILE 1 -->
+            <div class="file-card">
+                <div>
+                    <div class="file-icon">
+                        <i class="fas fa-file-alt"></i>
+                    </div>
+                    <div class="file-name">payload_list_v2.txt</div>
+                    <div class="file-meta">
+                        <span>1.42 MB</span>
+                        <span>2025-12-14 23:15</span>
+                    </div>
+                </div>
+                <button class="btn">
+                    <i class="fas fa-download"></i> DOWNLOAD
+                </button>
+            </div>
+
+            <!-- DEMO FILE 2 -->
+            <div class="file-card">
+                <div>
+                    <div class="file-icon">
+                        <i class="fas fa-file-alt"></i>
+                    </div>
+                    <div class="file-name">admin_creds_dump.txt</div>
+                    <div class="file-meta">
+                        <span>42 KB</span>
+                        <span>2025-12-12 09:30</span>
+                    </div>
+                </div>
+                <button class="btn">
+                    <i class="fas fa-download"></i> DOWNLOAD
+                </button>
+            </div>
+
+             <!-- DEMO FILE 3 -->
+             <div class="file-card">
+                <div>
+                    <div class="file-icon">
+                        <i class="fas fa-file-alt"></i>
+                    </div>
+                    <div class="file-name">security_audit_logs.txt</div>
+                    <div class="file-meta">
+                        <span>800 B</span>
+                        <span>2025-12-10 14:22</span>
+                    </div>
+                </div>
+                <button class="btn">
+                    <i class="fas fa-download"></i> DOWNLOAD
+                </button>
+            </div>
+        </section>
+    </div>
+    
+    <script>
+        // Subtle Mouse parallax effect
+        document.addEventListener('mousemove', (e) => {
+            const x = (window.innerWidth - e.pageX) / 100;
+            const y = (window.innerHeight - e.pageY) / 100;
+            document.body.style.backgroundPosition = `${x}px ${y}px`;
+        });
+    </script>
+</body>
+</html>
